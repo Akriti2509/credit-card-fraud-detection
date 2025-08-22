@@ -1,0 +1,7 @@
+## 📂 Dataset Access
+Due to GitHub file size limits, the dataset is not included in this repository.  
+You can download it directly from Kaggle:
+
+[👉 Credit Card Fraud Detection Dataset](https://www.kaggle.com/mlg-ulb/creditcardfraud)
+
+After downloading, place `creditcard.csv` in the project root directory before running the notebook.
